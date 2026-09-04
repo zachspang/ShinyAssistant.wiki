@@ -6,7 +6,7 @@ The patch we need is called `DisableNFC.ips`. Make sure you grab the right versi
 1. Rename this file to `code.ips`
 2. Insert your SD card into your pc
 3. Navigate to `SD\luma\titles`
-4. Make a new folder with the title ID of your game
+4. Make a new folder named as the title ID of your game, example for US `SD\luma\titles\00040000001B5000`
    - S TitleID: 0004000000164800
    - M TitleID: 0004000000175E00
    - US TitleID: 00040000001B5000
