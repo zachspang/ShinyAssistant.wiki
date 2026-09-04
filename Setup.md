@@ -38,6 +38,8 @@ This is the main action but it isn't super straight forward. This check is only 
 
 The actual detection is not checking whether the pokemon is shiny, its checking how different whatever is in the detection box is to what was in it last time. When a shiny pokemon is encountered it plays a shiny animation which delays the text boxes from appearing. This is better explained visually, below are two images at the same time in the macro. The most consistent place to detect is normally the text for throwing out your pokemon. Try to avoid having things that are the same in the detection box. A small detection box that is only around the text is the best option.
 
+
+For every non-shiny the check shiny action is hit when the text "Go Samurott" is on screen. When a shiny appears the animation delays the rest of the text appearing so when the check shiny action is hit something different is in the detection box.
 <img width="679" height="328" alt="image" src="https://github.com/user-attachments/assets/1ca30e23-1574-4461-be66-e95809540ec6" />
 
 # Random Encounter Loop
