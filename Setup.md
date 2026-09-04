@@ -40,6 +40,14 @@ The actual detection is not checking whether the pokemon is shiny, its checking 
 
 <img width="679" height="328" alt="image" src="https://github.com/user-attachments/assets/1ca30e23-1574-4461-be66-e95809540ec6" />
 
+# Random Encounter Loop
+
+When the random encounter loop action is hit the macro jumps back to the first action in the macro and keeps playing. If the app detects a flash from a random encounter starting the macro instantly jumps to the next action after the random encounter loop action. This can be used to loop movement buttons until a random encounter starts.
+
+<img width="502" height="536" alt="image" src="https://github.com/user-attachments/assets/2540d243-e5e0-4fc4-bb3e-a15f3f61360e" />
+
+
+This is an example of how this can be used. The character will move in circles until an encounter starts, then check for a shiny, then if it is not shiny it will run away, walk off the current tile and back on so it can find a new encounter, then loop.
 
 
 
